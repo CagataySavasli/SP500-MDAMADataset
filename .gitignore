@@ -1,0 +1,16 @@
+data/checkpoints/
+*.xlsx
+*.parquet
+*.csv
+*.pdf
+*.json
+.DS_Store
+!src/sp500_by_year.json
+*.pyc
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
